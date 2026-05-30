@@ -1,0 +1,19 @@
+# Archivos y carpetas pesadas/innecesarias
+jdk17.zip
+jdk17_extracted/
+maven.zip
+apache-maven-3.9.6/
+
+# Archivos de compilación de Maven
+target/
+*.jar
+*.war
+
+# Archivos del IDE (IntelliJ, Eclipse, VSCode)
+.idea/
+*.iml
+.vscode/
+
+# Logs y otros
+*.log
+.DS_Store
